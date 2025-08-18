@@ -52,6 +52,10 @@ class Game:
                 player.rect.top -= self.settings.SPEED
             if keys[pygame.K_DOWN]:
                 player.rect.top += self.settings.SPEED
+            if keys[pygame.K_LEFT]:
+                player.rect.left -= self.settings.SPEED
+            if keys[pygame.K_RIGHT]:
+                player.rect.left += self.settings.SPEED
             # and so on ...
  
  
